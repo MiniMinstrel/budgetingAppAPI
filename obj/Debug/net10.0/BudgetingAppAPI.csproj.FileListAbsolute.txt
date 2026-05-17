@@ -26,3 +26,4 @@
 /Users/johnscharff/Documents/Programming/budgetingAppAPI/BudgetingAppAPI/obj/Debug/net10.0/BudgetingAppAPI.pdb
 /Users/johnscharff/Documents/Programming/budgetingAppAPI/BudgetingAppAPI/obj/Debug/net10.0/BudgetingAppAPI.genruntimeconfig.cache
 /Users/johnscharff/Documents/Programming/budgetingAppAPI/BudgetingAppAPI/obj/Debug/net10.0/ref/BudgetingAppAPI.dll
+/Users/johnscharff/Documents/Programming/budgetingAppAPI/BudgetingAppAPI/obj/Debug/net10.0/BudgetingAppAPI.sourcelink.json

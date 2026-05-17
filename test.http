@@ -1,5 +1,60 @@
-GET http://localhost:5298
+GET http://localhost:5298/categories
 
 ###
 
 GET http://localhost:5298/categories/1
+
+###
+
+GET http://localhost:5298/categories/1/expenses
+
+###
+
+POST http://localhost:5298/categories
+Content-Type: application/json
+
+{
+    "name": "Food",
+    "maxBudget": 500
+}
+
+###
+
+POST http://localhost:5298/categories/3/expenses
+Content-Type: application/json
+
+{
+    "name": "Popcorn",
+    "amount": 100,
+    "date": "2024-06-01",
+    "categoryId": 1
+}
+
+###
+
+PUT http://localhost:5298/categories/1
+Content-Type: application/json
+
+{
+    "name": "Lots of Food",
+    "maxBudget": 600
+}
+
+###
+
+PUT http://localhost:5298/categories/1/expenses/1
+Content-Type: application/json
+
+{
+    "name": "Popcorn",
+    "amount": 150,
+    "date": "2024-06-01"
+}
+
+###
+
+DELETE http://localhost:5298/categories/1
+
+###
+
+DELETE http://localhost:5298/categories/2/expenses/3
