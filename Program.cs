@@ -1,37 +1,55 @@
 using BudgetingAppAPI.Dtos;
 
 var builder = WebApplication.CreateBuilder(args);
+
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("AllowFrontend",
+        policy =>
+        {
+            policy.WithOrigins("http://localhost:3000") // Replace with your frontend URL
+                  .AllowAnyHeader()
+                  .AllowAnyMethod();
+        });
+});
+
+builder.Services.AddControllers();
+
 var app = builder.Build();
+
+app.UseCors("AllowFrontend");
+
+Random rand = new Random();
 
 List<CategoriesDto> categories = [
   new (
-    1, 
+    rand.Next(), 
     "Food", 
     500, 
     new List<ExpensesDto>
     {
-      new (1, "Groceries", 150, DateOnly.FromDateTime(DateTime.Now), 1),
-      new (2, "Dining Out", 100, DateOnly.FromDateTime(DateTime.Now), 1)
+      new (rand.Next(), "Groceries", 50, DateOnly.FromDateTime(DateTime.Now), 1),
+      new (rand.Next(), "Dining Out", 25, DateOnly.FromDateTime(DateTime.Now), 1)
     }   
   ),
     new (
-        2, 
+        rand.Next(), 
         "Entertainment", 
         300, 
         new List<ExpensesDto>
         {
-        new (3, "Movies", 50, DateOnly.FromDateTime(DateTime.Now), 2),
-        new (4, "Concerts", 100, DateOnly.FromDateTime(DateTime.Now), 2)
+        new (rand.Next(), "Movies", 50, DateOnly.FromDateTime(DateTime.Now), 2),
+        new (rand.Next(), "Concerts", 100, DateOnly.FromDateTime(DateTime.Now), 2)
         }   
     ),
     new (
-        3, 
+        rand.Next(), 
         "Transportation", 
-        200, 
+        110, 
         new List<ExpensesDto>
         {
-        new (5, "Gas", 60, DateOnly.FromDateTime(DateTime.Now), 3),
-        new (6, "Public Transit", 40, DateOnly.FromDateTime(DateTime.Now), 3)
+        new (rand.Next(), "Gas", 60, DateOnly.FromDateTime(DateTime.Now), 3),
+        new (rand.Next(), "Public Transit", 40, DateOnly.FromDateTime(DateTime.Now), 3)
         }   
     )  
 ];
@@ -55,7 +73,7 @@ app.MapPost("/categories", (CreateCategoryDto newCategory) =>
     // Not sustainable, due to the fact that if we delete a category, we could have duplicate IDs. 
     // In a real application, we would use a database to handle this.
     var category = new CategoriesDto(
-        categories.Count + 1, 
+        rand.Next(), 
         newCategory.Name, 
         newCategory.MaxBudget, 
         new List<ExpensesDto>()
@@ -73,7 +91,7 @@ app.MapPost("/categories/{id}/expenses", (int id, CreateExpenseDto newExpense) =
     }
 
     var expense = new ExpensesDto(
-        category.Expenses.Count + 1, 
+        rand.Next(), 
         newExpense.Name, 
         newExpense.Amount, 
         newExpense.Date, 

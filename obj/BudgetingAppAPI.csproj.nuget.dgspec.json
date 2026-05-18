@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "/Users/johnscharff/Documents/Programming/budgetingAppAPI/BudgetingAppAPI/BudgetingAppAPI.csproj": {}
+    "C:\\Users\\swimk\\Programming-Projects\\Personal\\budgetingAppAPI\\budgetingAppAPI\\BudgetingAppAPI.csproj": {}
   },
   "projects": {
-    "/Users/johnscharff/Documents/Programming/budgetingAppAPI/BudgetingAppAPI/BudgetingAppAPI.csproj": {
+    "C:\\Users\\swimk\\Programming-Projects\\Personal\\budgetingAppAPI\\budgetingAppAPI\\BudgetingAppAPI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/johnscharff/Documents/Programming/budgetingAppAPI/BudgetingAppAPI/BudgetingAppAPI.csproj",
+        "projectUniqueName": "C:\\Users\\swimk\\Programming-Projects\\Personal\\budgetingAppAPI\\budgetingAppAPI\\BudgetingAppAPI.csproj",
         "projectName": "BudgetingAppAPI",
-        "projectPath": "/Users/johnscharff/Documents/Programming/budgetingAppAPI/BudgetingAppAPI/BudgetingAppAPI.csproj",
-        "packagesPath": "/Users/johnscharff/.nuget/packages/",
-        "outputPath": "/Users/johnscharff/Documents/Programming/budgetingAppAPI/BudgetingAppAPI/obj/",
+        "projectPath": "C:\\Users\\swimk\\Programming-Projects\\Personal\\budgetingAppAPI\\budgetingAppAPI\\BudgetingAppAPI.csproj",
+        "packagesPath": "C:\\Users\\swimk\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\swimk\\Programming-Projects\\Personal\\budgetingAppAPI\\budgetingAppAPI\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/Users/johnscharff/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\swimk\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -24,7 +24,6 @@
         },
         "frameworks": {
           "net10.0": {
-            "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {}
           }
@@ -39,11 +38,10 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net10.0": {
-          "framework": "net10.0",
           "targetAlias": "net10.0",
           "imports": [
             "net461",
@@ -64,7 +62,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.300/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
